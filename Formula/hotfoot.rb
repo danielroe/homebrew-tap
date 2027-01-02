@@ -1,30 +1,30 @@
 class Hotfoot < Formula
   desc "Fast git client for Rex and any terminal"
   homepage "https://github.com/danielroe/hotfoot"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/danielroe/hotfoot/releases/download/v0.1.0/hotfoot-0.1.0-macos-arm64.tar.gz"
-      sha256 "bb37ed140ed9c5c1a7199ade382ee7bc7d55007c296340c0c4adf98b4e3adfa2"
+      url "https://github.com/danielroe/hotfoot/releases/download/v0.2.0/hotfoot-0.2.0-macos-arm64.tar.gz"
+      sha256 "da358fa13e30987a05f0b27b695fb1b710203fb03cd6530483c3b5243bf7e760"
     end
 
     on_intel do
-      url "https://github.com/danielroe/hotfoot/releases/download/v0.1.0/hotfoot-0.1.0-macos-x86_64.tar.gz"
-      sha256 "4590259d71684a5e31ebe66d189d93bbbe45f9afde1f1144e68d4c46aae5e5ce"
+      url "https://github.com/danielroe/hotfoot/releases/download/v0.2.0/hotfoot-0.2.0-macos-x86_64.tar.gz"
+      sha256 "51792d02e6a5a4763c8ebaf86e17301725d89a5534d25f09bd5022bd6be4ab0d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/danielroe/hotfoot/releases/download/v0.1.0/hotfoot-0.1.0-linux-arm64.tar.gz"
-      sha256 "1b2443483bff9ab0b0eabb2169c4c5603293a7655ed0bca358267ead125cd2b6"
+      url "https://github.com/danielroe/hotfoot/releases/download/v0.2.0/hotfoot-0.2.0-linux-arm64.tar.gz"
+      sha256 "88209f0b940362eaec0b45e6174e7c75b7f7b58b0e8953db91622b21909e9bac"
     end
 
     on_intel do
-      url "https://github.com/danielroe/hotfoot/releases/download/v0.1.0/hotfoot-0.1.0-linux-x86_64.tar.gz"
-      sha256 "96285e8ed9613ad5b1a2ae4c98e5835a97440942aafc366cfd07e31d223bd5fd"
+      url "https://github.com/danielroe/hotfoot/releases/download/v0.2.0/hotfoot-0.2.0-linux-x86_64.tar.gz"
+      sha256 "957908b171f655ae4cce519ce6248fc059eb77b8d4eafbcd7876c1aced8592f6"
     end
   end
 
